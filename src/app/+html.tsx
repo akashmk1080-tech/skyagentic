@@ -9,7 +9,7 @@ html, body, #root {
   padding: 0;
   display: flex;
   flex: 1;
-  flex-direction: column;
+  flex-direction: row;
   background-color: #070A12;
   overflow: hidden;
   -webkit-font-smoothing: antialiased;

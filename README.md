@@ -1,6 +1,6 @@
 # Sky — Agentic AI & Autonomous Schedule Assistant
 
-**Sky** is a modern, reactive Android and cross-platform mobile application built with **React Native Expo (SDK 58)**, **Expo Router**, **Supabase**, and **Google Gemini AI**.
+**Sky** is a modern, reactive Android and cross-platform mobile application built with **React Native Expo (SDK 58)**, **Expo Router**, **Supabase**, and **chatgpt used amnd generated descrpition
 
 ---
 
